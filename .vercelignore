@@ -1,0 +1,4 @@
+SPEC.md
+.DS_Store
+.env*
+middleware.js
