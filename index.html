@@ -138,7 +138,7 @@ section[id]{scroll-margin-top:56px}#cookies{scroll-margin-top:0}
 .info h3{font-family:var(--body);text-transform:none;font-weight:700;font-size:clamp(22px,2vw,26px);line-height:1.2;letter-spacing:0}
 .price{font-weight:700;font-size:clamp(22px,2vw,26px);color:var(--btn);white-space:nowrap;font-variant-numeric:tabular-nums}
 .note{margin-top:8px;font-size:17px;max-width:30em}
-.has{margin-top:6px;font-size:15px;color:var(--muted)}
+p.has{margin-top:6px;font-size:15px;color:var(--muted)}
 .tag{display:inline-block;margin-bottom:14px;font-weight:700;font-size:15px;background:var(--butter);color:var(--ink);border-radius:999px;padding:5px 14px}
 .sw{display:flex;gap:0;margin-top:18px;border:1.5px solid var(--ink);border-radius:999px;width:max-content;padding:3px}
 .sw button{min-height:48px;min-width:84px;padding:0 18px;border-radius:999px;font-weight:600;font-size:17px;transition:background .25s var(--out),color .25s}
@@ -167,16 +167,21 @@ section[id]{scroll-margin-top:56px}#cookies{scroll-margin-top:0}
 .grid .card:not(.card-wide),.cc-grid .card{display:flex;flex-direction:column}
 .grid .card:not(.card-wide) .info,.cc-grid .card .info{flex:1;display:flex;flex-direction:column}
 .grid .card:not(.card-wide) .sw{margin-top:auto}
-.grid .card:not(.card-wide) .has{margin-bottom:18px}
+.grid .card:not(.card-wide) p.has{margin-bottom:18px}
 .cc-grid .card .qty{margin-top:auto}
 .cc-grid .card .cookie-note{margin-bottom:18px}
 .grid .qty,.cc-grid .qty{max-width:none}
 @media(min-width:700px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 32px}
-  .c-savoury{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
-  .c-savoury .img{aspect-ratio:4/3}
-  .c-savoury .info{padding-top:0}
-  .c-savoury .qty{max-width:340px}
+  .c-savoury{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:stretch}
+  .c-savoury .ph{height:100%}
+  .c-savoury .img{aspect-ratio:auto;height:100%;min-height:300px}
+  .c-savoury .img img{position:absolute;inset:0}
+  .c-savoury .tag{align-self:flex-start}
+  .c-savoury .info{padding-top:0;display:flex;flex-direction:column;min-height:clamp(300px,24vw,360px)}
+  .c-savoury .sw{margin-top:auto}
+  .c-savoury p.has{margin-bottom:18px}
+  .c-savoury .qty{max-width:none}
 }
 @media(min-width:1100px){
   .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 28px}
